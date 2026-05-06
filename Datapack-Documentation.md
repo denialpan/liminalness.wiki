@@ -13,23 +13,26 @@ To pair with this mod's custom generation system, it is possible to create entir
  └── data/
      └── example_namespace/
          └── dimension/
-             └── example.json
+             └── example_dimension.json
          └── dimension_mod_specific/
-             └── example.json
+             └── example_specifics.json
          └── dimension_type/
-             └── example.json
+             └── example_type.json
          └── schematics/
              ├── example_room_1.schem
              ├── example_room_2.schem
              └── example_room_3.schem
+         └── worldgen/
+             └── biome/
+                 └── example_biome.json
 ```
 For dimension creation, it is very similar to how vanilla datapack dimensions are defined, with the same format of Minecraft 1.21.1 of providing a dimension, a dimension type, and a worldgen biome, at the bare minimum.
 
 ## Datapack file examples
 Because this mod introduces a completely new generation system, there are requirements needed to be specified in order for the mod to recognize the custom dimension and to incorporate the proper schematic spawning mechanics.
 
-### `dimension/example.json`
-Provided below is an example that the mod itself uses to define its internal dimension. This format can be used for custom datapack dimensions:
+### `dimension/example_dimension.json`
+Provided below is an example that the actual mod itself uses to define its internal dimension. This format can be used for custom datapack dimensions:
 ```
 {
   "type": "example_namespace:example",
@@ -43,3 +46,32 @@ Provided below is an example that the mod itself uses to define its internal dim
 }
 ```
 ***Note: for the generator type, it must be defined as `liminalness:gen_frontier`, as this is the custom generator that the mod uses to generate the rooms.***
+
+### `dimension_type/example_type.json`
+Provided below is an example that the actual mod itself uses to define its internal dimension type. This format can be used for custom datapack dimensions:
+```
+{
+  "has_skylight": true,
+  "has_ceiling": false,
+  "has_ender_dragon_fight": false,
+  "coordinate_scale": 1,
+  "has_fixed_time": true,
+  "ambient_light": 0,
+  "skybox": "none",
+  "cardinal_light": "default",
+  "ultrawarm": false,
+  "natural": false,
+  "piglin_safe": false,
+  "respawn_anchor_works": false,
+  "bed_works": false,
+  "has_raids": false,
+  "infiniburn": "#minecraft:infiniburn_overworld",
+  "min_y": 0,
+  "height": 512,
+  "logical_height": 384,
+  "monster_spawn_light_level": 0,
+  "monster_spawn_block_light_limit": 0,
+  "effects": "minecraft:the_nether"
+}
+```
+There are no restrictions similar to `dimension/example_dimension.json`, the properties for this json can be collected from a [1.21.1 datapack generator](https://misode.github.io/dimension-type/).
