@@ -74,4 +74,25 @@ Provided below is an example that the actual mod itself uses to define its inter
   "effects": "minecraft:the_nether"
 }
 ```
-There are no restrictions similar to `dimension/example_dimension.json`, the properties for this json can be collected from a [1.21.1 datapack generator](https://misode.github.io/dimension-type/).
+There are no restrictions similar to `dimension/example_dimension.json`, the properties for this json can be collected from a [1.21.1 datapack dimension generator](https://misode.github.io/dimension-type/).
+
+### `worldgen/biome/example_biome.json`
+Provided below is an example that the actual mod itself uses to define its internal dimension biome type. This format can be used for custom datapack dimensions:
+```
+{
+  "temperature": 0,
+  "downfall": 0,
+  "has_precipitation": false,
+  "effects": {
+    "sky_color": 0,
+    "fog_color": 0,
+    "water_color": 0,
+    "water_fog_color": 0
+  },
+  "spawners": {},
+  "spawn_costs": {},
+  "carvers": {},
+  "features": []
+}
+```
+There are no restrictions similar to `dimension/example_dimension.json`, the properties for this json can be collected from a [1.21.1 datapack worldgen biome generator](https://misode.github.io/worldgen/biome/).
