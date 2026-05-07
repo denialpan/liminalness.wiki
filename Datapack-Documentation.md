@@ -31,8 +31,8 @@ For dimension creation, it is very similar to how vanilla datapack dimensions ar
 ## Datapack file examples
 Because this mod introduces a completely new generation system, there are requirements needed to be specified in order for the mod to recognize the custom dimension and to incorporate the proper schematic spawning mechanics.
 
-### `dimension_mod_specific/example.json`
-Provided below is a format that the mod parses through specifically for the mod, contents that are not used or traditionally found in datapacks. This file dictates many custom settings for the dimension and the properties of schematics, with its description and values displayed in the following tables:
+### `dimension_custom_dimension/example.json`
+Provided below is a format that the mod parses through specifically for the mod, contents that are not used or traditionally found in datapacks. **This must must have the same name as the `.json` in `dimension/`.** This file dictates many custom settings for the dimension and the properties of schematics, with its description and values displayed in the following tables:
 ```
 {
   "player_spawn_generation_y": 128,
@@ -73,7 +73,7 @@ Provided below is a format that the mod parses through specifically for the mod,
 | generation_radius_horizontal | int | 64 | Radius of horizontal block distance to detect player location to continue generation from | 
 | generation_radius_horizontal | int | 16 | Radius of vertical block distance to detect player location to continue generation from |
 
-***This table only includes the properties of the dimension. For the properties that are for schematics, refer to here.***
+***This table only includes the properties of the dimension. For the properties that are for schematics, refer to [here](https://github.com/denialpan/liminalness/wiki/Schematic-Specifics#schematics).***
 
 ### `schematics/`
 This folder has no configuration on its own, it solely consists of reading schematic `.schem` files during world loading. Individual schematic configuration is available, refer to here.
