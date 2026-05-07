@@ -20,6 +20,9 @@ While schematics can come in nearly any size to contain anything, there are some
 - Schematics can have multiple connections on the same facing plane, so long as they are not connected, it will be seen as its own individual rectangular shape.
 - You do not need to create rotated versions of your builds, the mod automatically does this in every 4 cardinal directions for each individual schematic.
   - Automatic vertical rotation is not supported, as some block entities cannot be rotated vertically, like a vertical furnace.
+
+There is additional support to customize the properties of schematics themselves, such as their spawning rate, connection possibilities, variant types, etc. This is done in the file located at `data/<namespace>/dimension_mod_specific
+
 ### Designing your build
 There are no design restrictions for this section, however, similar as before, there are information that is good to know in the building process.
 - Use only vanilla blocks for Minecraft 1.21.1, as this mod is intended for this version and vanilla gameplay.
