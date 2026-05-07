@@ -14,8 +14,8 @@ To pair with this mod's custom generation system, it is possible to create entir
      └── example_namespace/
          └── dimension/
              └── example_dimension.json
-         └── dimension_mod_specific/
-             └── example_specifics.json
+         └── dimension_custom_dimension/
+             └── example_dimension.json
          └── dimension_type/
              └── example_type.json
          └── schematics/
