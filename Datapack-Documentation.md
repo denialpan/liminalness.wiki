@@ -31,6 +31,46 @@ For dimension creation, it is very similar to how vanilla datapack dimensions ar
 ## Datapack file examples
 Because this mod introduces a completely new generation system, there are requirements needed to be specified in order for the mod to recognize the custom dimension and to incorporate the proper schematic spawning mechanics.
 
+### `dimension_mod_specific/example.json`
+Provided below is a format that the mod parses through specifically for the mod, contents that are not used or traditionally found in datapacks. This file dictates many custom settings for the dimension and the properties of schematics, with its description and values displayed in the following tables:
+```
+{
+  "player_spawn_generation_y": 128,
+  "dimension_min_y": 0,
+  "dimension_max_y": 384,
+  "fill_space": "minecraft:smooth_sandstone",
+  "generation_radius_horizontal": 64,
+  "generation_radius_vertical": 16,
+  "steps_per_tick": 10,
+  "min_rooms": 100,
+
+  "default_weight": 50,
+  "default_mirrored_variants": true,
+  "default_literal_match": true,
+  "default_can_connect_itself_vertically": true,
+  "default_can_connect_itself_horizontally": true,
+  "default_schematics_dir": "schematics",
+  "default_schematic_levels": [1],
+  "default_weight_penalty": 0,
+
+  "schematics": [
+    {
+      "name": "example_room_1.schem",
+      "weight": 1,
+      "can_connect_itself_vertically": false,
+      "can_connect_itself_horizontally": false,
+      "levels": [1]
+    }
+  ]
+}
+```
+For this table, this only includes the properties of the dimension. For the properties that are for schematics, refer to schematics specifics
+| Property | Type | Default | Description |
+| --- | --- | --- | --- |
+| player_spawn_generation_y | int | `128` | The initial spawn y location that the player will spawn at, as well as the first room |
+| dimension_min_y | int | `0` | The "design" y level min height |
+
+
 ### `dimension/example_dimension.json`
 Provided below is an example that the actual mod itself uses to define its internal dimension. This format can be used for custom datapack dimensions:
 ```
