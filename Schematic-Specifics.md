@@ -21,7 +21,31 @@ While schematics can come in nearly any size to contain anything, there are some
 - You do not need to create rotated versions of your builds, the mod automatically does this in every 4 cardinal directions for each individual schematic.
   - Automatic vertical rotation is not supported, as some block entities cannot be rotated vertically, like a vertical furnace.
 
-There is additional support to customize the properties of schematics themselves, such as their spawning rate, connection possibilities, variant types, etc. This is done in the file located at `data/<namespace>/dimension_mod_specific
+There is additional support to customize the properties of schematics themselves, such as their spawning rate, connection possibilities, variant types, etc. This is done in the file located at `data/<namespace>/dimension_custom_configuration/`. The following contains only the properties and table descriptions that pertain to schematics, for global dimension configuration values, refer to [datapack documentation](https://github.com/denialpan/liminalness/wiki/Datapack-Documentation):
+```
+{
+// assume dimension properties exist above here
+
+"default_weight": 50,
+  "default_mirrored_variants": true,
+  "default_literal_match": true,
+  "default_can_connect_itself_vertically": true,
+  "default_can_connect_itself_horizontally": true,
+  "default_schematic_levels": [1],
+  "default_weight_penalty": 0,
+
+  "schematics": [
+    {
+      "name": "ddd_backrooms_level_1_hall_intersection_1.schem",
+      "weight": 1,
+      "can_connect_itself_vertically": false,
+      "can_connect_itself_horizontally": false,
+      "levels": [1]
+    },
+  ]
+}
+```
+
 
 ### Designing your build
 There are no design restrictions for this section, however, similar as before, there are information that is good to know in the building process.
