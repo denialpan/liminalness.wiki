@@ -55,7 +55,7 @@ There is additional support to customize the properties of schematics themselves
 | default_schematic_levels | int array | `[1]` | The valid levels that a schematic can connect to. This helps in creating a leveling system, as well as aid in creating infinitely many unique connections. For example, shematics with a level of [1, 2, 3] allow connections from other schematics of levels any of 1, 2, or 3. However, a schematic level of only [1, 2] will not connect to a schematic level of [3, 4] |
 | default_weight_penalty | int | `0` | The weight penalty incurred when this schematic and its variants generate. This aids in preventing a schematic with many connections to dominate generation. For example, if a schematic has a starting `"weight": 50"` with `"weight_penalty": 5`, then every time this schematic generates, its effective weight will be reduced to `"weight": 45` temporarily, reducing its next chance to generate out of the collective weight pool |
 
-***This table includes the values and descriptions for default schematic values. To add explicit overrides to individual schematic files, remove the `default_` prefix from the property name.***
+***This table includes the values and descriptions for default schematic values. To add explicit overrides to individual schematic files, remove the `default_` prefix from the property name.*** ***This table only includes the properties of the dimension. For the properties that are for dimension, refer to [here](https://github.com/denialpan/liminalness/wiki/Datapack-Documentation#dimension_custom_dimensionexamplejson).***
 
 ### Designing your build
 There are no design restrictions for this section, however, similar as before, there are information that is good to know in the building process.
