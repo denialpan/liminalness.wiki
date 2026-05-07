@@ -3,7 +3,7 @@ Datapacks can include custom schematic files, each with their varying properties
 
 ## Structural Requirements
 In order for schematic files to properly generate and connect to other schematic files, connection points in the form of rectangular planes need to be created. These are fairly simple, however the combination and properties can allow for a near infinite amount of unique combinations to occur.
-### Connection Planes
+### Connection planes
 These are 2d rectangular planes that are "openings" for other schematics to recognize. These planes come with three distinct properties: width, height, and stained glass pattern. For these connection planes, they follow these restrictions:
 - All vanilla stained glass are explicitly registered as connection plane block types
   - This also means that you cannot use vanilla stained glass in the wall boundaries or corners of your builds, as they will be automatically be replaced with air. They can exist within the centers of schematics however for decorative purposes.
@@ -16,7 +16,23 @@ These are 2d rectangular planes that are "openings" for other schematics to reco
   - i.e. a lime stained glass connection plane plane of `width * height` will NOT connect to blue stained glass connection plane of same `width * height`
 ### Schematics
 While schematics can come in nearly any size to contain anything, there are some requirements and important information here as well
-- Minimum schematic size is `3x3x3`, as the minimum connection plane size is a 1x1 stained glass block
+- Minimum schematic size is `3x3x3` blocks, as the minimum connection plane size is a 1x1 stained glass block
 - Schematics can have multiple connections on the same facing plane, so long as they are not connected, it will be seen as its own individual rectangular shape.
 - You do not need to create rotated versions of your builds, the mod automatically does this in every 4 cardinal directions for each individual schematic.
   - Automatic vertical rotation is not supported, as some block entities cannot be rotated vertically, like a vertical furnace.
+### Designing your build
+There are no design restrictions for this section, however, similar as before, there are information that is good to know in the building process.
+- Use only vanilla blocks for Minecraft 1.21.1, as this mod is intended for this version and vanilla gameplay.
+  - Custom content is theoretically possible, as the mod pulls its contents from the item registry after the game loads, but by default, this mod will not include external mod dependencies to load those contents properly. If custom content is found but the game does not have the mod, they will simply be replaced to `minecraft:air` blocks.
+- Limit schematic sizes to `30x30x30` blocks.
+  - This is not a strict requirement, just a recommendation. Be aware that the larger the schematic, the more that the mod has to write each block, including carving out `minecraft:air` blocks for traversable areas.
+  - If you wish to create large builds or points of interest, divide your build into smaller schematic parts, then create unique one-time-use connection points.
+- Blocks of `minecraft:air` should be used as traversable areas.
+  - It is recommended that walls, ceilings, and ground should be flush all around the schematic boundaries when facing outwards. If your schematic contains blocks of `minecraft:air` from outwards sides of your primary build, those air blocks will still be written outside and cause gaps.
+### Placeholder blocks
+Because this mod is purely vanilla, there are some blocks reserved by the mod. As mentioned before, stained glass blocks are used for connection points, but there are also some other mod mechanics that require other placeholder blocks to give some meaningful gameplay. The choice of these placeholder blocks were best chosen for their inability to be naturally obtained in the game. ***Since this mod introduces no new content beyond the vanilla game, only one true vanilla block is currently unusable.***
+- All vanilla stained glass are reserved for connection points and its patterns. If they are placed alongside the boundaries of the schematic, they will be removed on generation.
+- Orange wool will be replaced with a chest when generated with completely random contents inside. This include external mod items!
+  - Normal chests work just fine, and its contents can be manually specified and saved in schematics.
+- End portal frames serve as a random teleportation to either another dimension, if available, or the overworld.
+- Structure and jigsaw blocks serve as direct teleportations back to the overworld.
