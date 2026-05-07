@@ -36,3 +36,11 @@ Because this mod is purely vanilla, there are some blocks reserved by the mod. A
   - Normal chests work just fine, and its contents can be manually specified and saved in schematics.
 - End portal frames serve as a random teleportation to either another dimension, if available, or the overworld.
 - Structure and jigsaw blocks serve as direct teleportations back to the overworld.
+### Testing and sharing
+Once you are done with your builds, save each one individually as `.schem` files. The mod currently supports both the formats that 1.21.1 WorldEdit and Axiom creates, apparently their formats differ slightly. There are no restrictions in how you name your schematic files, but here are some basic tips to avoid confusion with others.
+- Prefix each schematic with your ign to prevent conflicts with other files.
+- After your ign, use a few words or numbers to describe the schematic, separated with underscores.
+  - i.e. `ddd_backrooms_hall_1.schem`, to indicate a simple hallway, variant 1
+  - i.e. `ddd_backrooms_loot_2.schem`, to indicate a loot room, variant 2
+- Place your schematics into your datapack folder under `data/<example_namespace>/schematics/`. For the entirety of the datapack structure, refer to [datapack documentation](https://github.com/denialpan/liminalness/wiki/Datapack-Documentation).
+- To test ingame, load your datapack into the world, then execute the command `/liminalness debug <datapack_namespace>:<dimension_name>` to teleport to your dimension. 
