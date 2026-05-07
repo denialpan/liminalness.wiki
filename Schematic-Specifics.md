@@ -45,7 +45,17 @@ There is additional support to customize the properties of schematics themselves
   ]
 }
 ```
+| Property | Type | Default | Description |
+| --- | --- | --- | --- |
+| default_weight | int | `50` | This is the weighted value out of total weights given for schematics. This effectively is the chance rate at which a schematic would generate |
+| default_mirrored_variants | boolean  | `true` | Whether mirrored variants of the schematic would generate automatically |
+| default_literal_match | boolean | `true` | Whether the connection planes must canonically match. For example, the connection planes opposite facing into each other line up. If set to `false`, then as long as the connection plane contains the same width, height, and stained glass pattern, then it will be considered a valid connection |
+| default_can_connect_itself_vertically | boolean | `true` | Whether a schematic and its rotated variants can connect to itself vertically |
+| default_can_connect_itself_horizontally | boolean | `true` | Whether a schematic and its rotated variants can connect to itself horizontally |
+| default_schematic_levels | int array | `[1]` | The valid levels that a schematic can connect to. This helps in creating a leveling system, as well as aid in creating infinitely many unique connections. For example, shematics with a level of [1, 2, 3] allow connections from other schematics of levels any of 1, 2, or 3. However, a schematic level of only [1, 2] will not connect to a schematic level of [3, 4] |
+| default_weight_penalty | int | `0` | The weight penalty incurred when this schematic and its variants generate. This aids in preventing a schematic with many connections to dominate generation. For example, if a schematic has a starting `"weight": 50"` with `"weight_penalty": 5`, then every time this schematic generates, its effective weight will be reduced to `"weight": 45` temporarily, reducing its next chance to generate out of the collective weight pool |
 
+***This table includes the values and descriptions for default schematic values. To add explicit overrides to individual schematic files, remove the `default_` prefix from the property name.***
 
 ### Designing your build
 There are no design restrictions for this section, however, similar as before, there are information that is good to know in the building process.
