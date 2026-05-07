@@ -43,4 +43,4 @@ Once you are done with your builds, save each one individually as `.schem` files
   - i.e. `ddd_backrooms_hall_1.schem`, to indicate a simple hallway, variant 1
   - i.e. `ddd_backrooms_loot_2.schem`, to indicate a loot room, variant 2
 - Place your schematics into your datapack folder under `data/<example_namespace>/schematics/`. For the entirety of the datapack structure, refer to [datapack documentation](https://github.com/denialpan/liminalness/wiki/Datapack-Documentation).
-- To test ingame, load your datapack into the world, then execute the command `/liminalness debug <datapack_namespace>:<dimension_name>` to teleport to your dimension. 
+- To test ingame, create and load your [datapack](https://github.com/denialpan/liminalness/wiki/Datapack-Documentation) into the world, then execute the command `/liminalness debug <datapack_namespace>:<dimension_name>` to teleport to your dimension. 
