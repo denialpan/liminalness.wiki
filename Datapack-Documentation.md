@@ -64,12 +64,19 @@ Provided below is a format that the mod parses through specifically for the mod,
   ]
 }
 ```
-For this table, this only includes the properties of the dimension. For the properties that are for schematics, refer to schematics specifics
 | Property | Type | Default | Description |
 | --- | --- | --- | --- |
 | player_spawn_generation_y | int | `128` | The initial spawn y location that the player will spawn at, as well as the first room |
-| dimension_min_y | int | `0` | The "design" y level min height |
+| dimension_min_y | int | `0` | The fill space y level minimum height. This is not the same as defining the minimum bounds of the dimension |
+| dimension_max_y | int | `0` | The fill space y level maximum height. This is not the same as defining the maximum bounds of the dimension |
+| fill_space | Minecraft Block Type | `minecraft:air` | The filled space of the dimension that rooms carve into, from `dimension_min_y` to `dimension_max_y` |
+| generation_radius_horizontal | int | 64 | Radius of horizontal block distance to detect player location to continue generation from | 
+| generation_radius_horizontal | int | 16 | Radius of vertical block distance to detect player location to continue generation from |
 
+***This table only includes the properties of the dimension. For the properties that are for schematics, refer to here.***
+
+### `schematics/`
+This folder has no configuration on its own, it solely consists of reading schematic `.schem` files during world loading. Individual schematic configuration is available, refer to here.
 
 ### `dimension/example_dimension.json`
 Provided below is an example that the actual mod itself uses to define its internal dimension. This format can be used for custom datapack dimensions:
