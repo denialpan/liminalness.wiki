@@ -2,6 +2,7 @@
 To pair with this mod's custom generation system, it is possible to create entirely custom dimensions of varying properties and custom schematics to create a new feel and appearance however you like.
 
 ### Example datapack structure
+An example datapack is available for download [here](https://github.com/denialpan/liminalness/tree/main/example_datapack).
 
 ```
 // Quick datapack structure example to customize how schematic files will be read, and to register new schematic files
