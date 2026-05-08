@@ -25,8 +25,9 @@ There is additional support to customize the properties of schematics themselves
 ```
 {
 // assume dimension properties exist above here
-
-"default_weight": 50,
+  
+  "default_initial_spawn": false,
+  "default_weight": 50,
   "default_mirrored_variants": true,
   "default_literal_match": true,
   "default_can_connect_itself_vertically": true,
@@ -38,6 +39,7 @@ There is additional support to customize the properties of schematics themselves
     {
       "name": "ddd_backrooms_level_1_hall_intersection_1.schem",
       "weight": 1,
+      "initial_spawn": true,
       "can_connect_itself_vertically": false,
       "can_connect_itself_horizontally": false,
       "levels": [1]
@@ -47,6 +49,7 @@ There is additional support to customize the properties of schematics themselves
 ```
 | Property | Type | Default | Description |
 | --- | --- | --- | --- |
+| default_initial_spawn | boolean | `false` | Whether this schematic should be considered to be an initial spawn in random teleport |
 | default_weight | int | `50` | This is the weighted value out of total weights given for schematics. This effectively is the chance rate at which a schematic would generate |
 | default_mirrored_variants | boolean  | `true` | Whether mirrored variants of the schematic would generate automatically |
 | default_literal_match | boolean | `true` | Whether the connection planes must canonically match. For example, the connection planes opposite facing into each other line up. If set to `false`, then as long as the connection plane contains the same width, height, and stained glass pattern, then it will be considered a valid connection |
