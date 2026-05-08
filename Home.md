@@ -9,4 +9,4 @@ As of August 8, 2026, builders are able to contribute directly to the mod before
 - [Datapack Documentation](https://github.com/denialpan/liminalness/wiki/Datapack-Documentation)
 - [Schematic Specifics](https://github.com/denialpan/liminalness/wiki/Schematic-Specifics)
 
-If something is not listed or expected, feel free to give feedback here.
+If something is not listed or expected, feel free to give feedback [here](https://github.com/denialpan/liminalness/issues).
