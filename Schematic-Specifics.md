@@ -1,9 +1,6 @@
 # About
 Datapacks can include custom schematic files, each with their varying properties. There are some specifics required for schematics to be properly recognized and to have property connections to other schematics during generation, however, none are very restrictive on their own, and the freedom to create schematics is fairly unhindered when creating any design.
 
-## Builders can contribute!
-As of August 8, 2026, builders are able to contribute directly to the mod before the initial release. If you wish to create your own build and have it incorporated officially in the mod, join the [discord](https://discord.com/invite/SMPYEU8uEY) and share your builds.
-
 ## Structural Requirements
 In order for schematic files to properly generate and connect to other schematic files, connection points in the form of rectangular planes need to be created. These are fairly simple, however the combination and properties can allow for a near infinite amount of unique combinations to occur.
 ### Connection planes
